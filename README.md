@@ -5,7 +5,14 @@ Trabajo en proyectos relacionados con **aerodinámica computacional**, **program
 y **mantenimiento aeronáutico**, con especial interés en simulaciones de alta fidelidad y
 herramientas de análisis técnico.
 
-📍 Palma del Río, Córdoba, España
+📍 Sevilla, España
+
+---
+
+## 💼 Actualmente
+
+- ✈️ **Ingeniero de Línea de Vuelo** en **ALTEN**, como consultor para **Airbus** en el programa **A400M** (Sevilla).
+- 🎓 Cursando el **Máster en Mecánica de Fluidos Computacional** (URV + UNIR).
 
 ---
 
@@ -20,7 +27,7 @@ Actualmente me interesa seguir creciendo en proyectos de:
 
 - CFD de alto orden y aerodinámica computacional
 - Simulación numérica y programación científica con Python y MATLAB
-- Mantenimiento y aeronavegabilidad
+- Mantenimiento, aeronavegabilidad e ingeniería de línea de vuelo
 - Optimización aerodinámica y análisis de datos de ingeniería
 - I+D en ingeniería aeroespacial
 
@@ -41,6 +48,7 @@ Actualmente me interesa seguir creciendo en proyectos de:
 - MATLAB
 - PyFR
 - Pointwise
+- OpenFOAM
 - ParaView
 - CATIA
 - LaTeX
