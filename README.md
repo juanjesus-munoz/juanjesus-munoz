@@ -85,6 +85,6 @@ PyFR, Pointwise, ParaView, MATLAB, Python
 
 - 🌐 **Portfolio:** [juanjesus-munoz.github.io](https://juanjesus-munoz.github.io)
 - 💼 **LinkedIn:** [linkedin.com/in/juanjesusmunozaguilera](https://linkedin.com/in/juanjesusmunozaguilera)
-- 📄 **Europass:** [Ver CV completo](https://europa.eu/europass/eportfolio/api/eprofile/shared-profile/juan+jes%C3%BAs-mu%C3%B1oz+aguilera/7ef2a328-e55b-469d-94ff-8b6bc7b526cd?view=html)
+- 📄 **Europass:** [Ver CV completo](https://europa.eu/europass/eportfolio/api/eprofile/shared-profile/juan+jes%C3%BAs-mu%C3%B1oz+aguilera/bf387fc5-5ff8-400e-bb10-d5316baa3c0c?view=html)
 - 🐙 **GitHub:** [github.com/juanjesus-munoz](https://github.com/juanjesus-munoz)
 - ✉️ **Correo:** [juanjesus.munoza03@gmail.com](mailto:juanjesus.munoza03@gmail.com)
